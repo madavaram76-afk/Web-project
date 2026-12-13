@@ -1,0 +1,2102 @@
+[
+  {
+    "order_id": "ORD00001",
+    "order_date": "2025-04-25",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 5,
+    "unit_price_inr": 65000,
+    "discount_percent": 0,
+    "total_amount_inr": 325000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00002",
+    "order_date": "2025-01-16",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 7,
+    "unit_price_inr": 14000,
+    "discount_percent": 0,
+    "total_amount_inr": 98000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00003",
+    "order_date": "2025-08-03",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 4,
+    "unit_price_inr": 65000,
+    "discount_percent": 15,
+    "total_amount_inr": 221000.0,
+    "payment_status": "Paid",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00004",
+    "order_date": "2025-08-05",
+    "customer": {
+      "customer_id": "CUST010",
+      "customer_name": "Neha Gupta",
+      "city": "Jaipur",
+      "state": "Rajasthan"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 1,
+    "unit_price_inr": 1800,
+    "discount_percent": 0,
+    "total_amount_inr": 1800,
+    "payment_status": "Pending",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00005",
+    "order_date": "2025-02-17",
+    "customer": {
+      "customer_id": "CUST003",
+      "customer_name": "Rahul Singh",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 6,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 72000,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00006",
+    "order_date": "2025-08-24",
+    "customer": {
+      "customer_id": "CUST006",
+      "customer_name": "Meera Iyer",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD006",
+      "product_name": "Mouse",
+      "category": "Accessories"
+    },
+    "quantity": 5,
+    "unit_price_inr": 900,
+    "discount_percent": 0,
+    "total_amount_inr": 4500,
+    "payment_status": "Paid",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00007",
+    "order_date": "2025-04-09",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 6,
+    "unit_price_inr": 1800,
+    "discount_percent": 15,
+    "total_amount_inr": 9180.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00008",
+    "order_date": "2025-02-21",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 2,
+    "unit_price_inr": 1800,
+    "discount_percent": 0,
+    "total_amount_inr": 3600,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00009",
+    "order_date": "2025-07-01",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD006",
+      "product_name": "Mouse",
+      "category": "Accessories"
+    },
+    "quantity": 3,
+    "unit_price_inr": 900,
+    "discount_percent": 5,
+    "total_amount_inr": 2565.0,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00010",
+    "order_date": "2025-08-25",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 4,
+    "unit_price_inr": 8500,
+    "discount_percent": 0,
+    "total_amount_inr": 34000,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00011",
+    "order_date": "2025-04-28",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 6,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 72000,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00012",
+    "order_date": "2025-10-18",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 2,
+    "unit_price_inr": 1800,
+    "discount_percent": 0,
+    "total_amount_inr": 3600,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00013",
+    "order_date": "2025-05-16",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD007",
+      "product_name": "Printer",
+      "category": "Electronics"
+    },
+    "quantity": 8,
+    "unit_price_inr": 16000,
+    "discount_percent": 0,
+    "total_amount_inr": 128000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00014",
+    "order_date": "2025-07-24",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 7,
+    "unit_price_inr": 1800,
+    "discount_percent": 15,
+    "total_amount_inr": 10710.0,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00015",
+    "order_date": "2025-02-26",
+    "customer": {
+      "customer_id": "CUST003",
+      "customer_name": "Rahul Singh",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD008",
+      "product_name": "Headset",
+      "category": "Accessories"
+    },
+    "quantity": 2,
+    "unit_price_inr": 2500,
+    "discount_percent": 0,
+    "total_amount_inr": 5000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00016",
+    "order_date": "2025-11-02",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 7,
+    "unit_price_inr": 14000,
+    "discount_percent": 10,
+    "total_amount_inr": 88200.0,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00017",
+    "order_date": "2025-05-17",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 2,
+    "unit_price_inr": 65000,
+    "discount_percent": 15,
+    "total_amount_inr": 110500.0,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00018",
+    "order_date": "2025-01-02",
+    "customer": {
+      "customer_id": "CUST005",
+      "customer_name": "Vikram Nair",
+      "city": "Kochi",
+      "state": "Kerala"
+    },
+    "product": {
+      "product_id": "PROD007",
+      "product_name": "Printer",
+      "category": "Electronics"
+    },
+    "quantity": 3,
+    "unit_price_inr": 16000,
+    "discount_percent": 10,
+    "total_amount_inr": 43200.0,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00019",
+    "order_date": "2025-11-08",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 5,
+    "unit_price_inr": 14000,
+    "discount_percent": 15,
+    "total_amount_inr": 59500.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00020",
+    "order_date": "2025-06-15",
+    "customer": {
+      "customer_id": "CUST006",
+      "customer_name": "Meera Iyer",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 1,
+    "unit_price_inr": 8500,
+    "discount_percent": 15,
+    "total_amount_inr": 7225.0,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00021",
+    "order_date": "2025-01-30",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD006",
+      "product_name": "Mouse",
+      "category": "Accessories"
+    },
+    "quantity": 5,
+    "unit_price_inr": 900,
+    "discount_percent": 0,
+    "total_amount_inr": 4500,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00022",
+    "order_date": "2025-03-06",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD008",
+      "product_name": "Headset",
+      "category": "Accessories"
+    },
+    "quantity": 2,
+    "unit_price_inr": 2500,
+    "discount_percent": 15,
+    "total_amount_inr": 4250.0,
+    "payment_status": "Paid",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00023",
+    "order_date": "2025-11-07",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 5,
+    "unit_price_inr": 8500,
+    "discount_percent": 15,
+    "total_amount_inr": 36125.0,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00024",
+    "order_date": "2025-07-11",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 5,
+    "unit_price_inr": 12000,
+    "discount_percent": 10,
+    "total_amount_inr": 54000.0,
+    "payment_status": "Refunded",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00025",
+    "order_date": "2025-06-23",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 4,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 48000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00026",
+    "order_date": "2025-01-31",
+    "customer": {
+      "customer_id": "CUST010",
+      "customer_name": "Neha Gupta",
+      "city": "Jaipur",
+      "state": "Rajasthan"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 1,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 12000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00027",
+    "order_date": "2025-05-02",
+    "customer": {
+      "customer_id": "CUST001",
+      "customer_name": "Aarav Sharma",
+      "city": "Bengaluru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD006",
+      "product_name": "Mouse",
+      "category": "Accessories"
+    },
+    "quantity": 2,
+    "unit_price_inr": 900,
+    "discount_percent": 15,
+    "total_amount_inr": 1530.0,
+    "payment_status": "Pending",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00028",
+    "order_date": "2025-08-31",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 8,
+    "unit_price_inr": 8500,
+    "discount_percent": 0,
+    "total_amount_inr": 68000,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00029",
+    "order_date": "2025-08-05",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 7,
+    "unit_price_inr": 14000,
+    "discount_percent": 5,
+    "total_amount_inr": 93100.0,
+    "payment_status": "Refunded",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00030",
+    "order_date": "2025-06-23",
+    "customer": {
+      "customer_id": "CUST001",
+      "customer_name": "Aarav Sharma",
+      "city": "Bengaluru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 1,
+    "unit_price_inr": 14000,
+    "discount_percent": 10,
+    "total_amount_inr": 12600.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00031",
+    "order_date": "2025-08-05",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 8,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 96000,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00032",
+    "order_date": "2025-10-09",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 2,
+    "unit_price_inr": 12000,
+    "discount_percent": 10,
+    "total_amount_inr": 21600.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00033",
+    "order_date": "2025-03-27",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 2,
+    "unit_price_inr": 65000,
+    "discount_percent": 0,
+    "total_amount_inr": 130000,
+    "payment_status": "Refunded",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00034",
+    "order_date": "2025-03-26",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 7,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 84000,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00035",
+    "order_date": "2025-08-05",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 8,
+    "unit_price_inr": 1800,
+    "discount_percent": 5,
+    "total_amount_inr": 13680.0,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00036",
+    "order_date": "2025-10-24",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 4,
+    "unit_price_inr": 1800,
+    "discount_percent": 0,
+    "total_amount_inr": 7200,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00037",
+    "order_date": "2025-09-29",
+    "customer": {
+      "customer_id": "CUST001",
+      "customer_name": "Aarav Sharma",
+      "city": "Bengaluru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 8,
+    "unit_price_inr": 65000,
+    "discount_percent": 15,
+    "total_amount_inr": 442000.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00038",
+    "order_date": "2025-11-01",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 3,
+    "unit_price_inr": 14000,
+    "discount_percent": 0,
+    "total_amount_inr": 42000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00039",
+    "order_date": "2025-11-01",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 4,
+    "unit_price_inr": 14000,
+    "discount_percent": 15,
+    "total_amount_inr": 47600.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00040",
+    "order_date": "2025-06-10",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD006",
+      "product_name": "Mouse",
+      "category": "Accessories"
+    },
+    "quantity": 5,
+    "unit_price_inr": 900,
+    "discount_percent": 0,
+    "total_amount_inr": 4500,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00041",
+    "order_date": "2025-06-11",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 5,
+    "unit_price_inr": 8500,
+    "discount_percent": 10,
+    "total_amount_inr": 38250.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00042",
+    "order_date": "2025-04-20",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 2,
+    "unit_price_inr": 14000,
+    "discount_percent": 15,
+    "total_amount_inr": 23800.0,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00043",
+    "order_date": "2025-05-26",
+    "customer": {
+      "customer_id": "CUST006",
+      "customer_name": "Meera Iyer",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 4,
+    "unit_price_inr": 14000,
+    "discount_percent": 5,
+    "total_amount_inr": 53200.0,
+    "payment_status": "Paid",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00044",
+    "order_date": "2025-06-03",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 1,
+    "unit_price_inr": 1800,
+    "discount_percent": 15,
+    "total_amount_inr": 1530.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00045",
+    "order_date": "2025-03-21",
+    "customer": {
+      "customer_id": "CUST005",
+      "customer_name": "Vikram Nair",
+      "city": "Kochi",
+      "state": "Kerala"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 2,
+    "unit_price_inr": 14000,
+    "discount_percent": 15,
+    "total_amount_inr": 23800.0,
+    "payment_status": "Pending",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00046",
+    "order_date": "2025-05-16",
+    "customer": {
+      "customer_id": "CUST010",
+      "customer_name": "Neha Gupta",
+      "city": "Jaipur",
+      "state": "Rajasthan"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 6,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 72000,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00047",
+    "order_date": "2025-01-23",
+    "customer": {
+      "customer_id": "CUST001",
+      "customer_name": "Aarav Sharma",
+      "city": "Bengaluru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 7,
+    "unit_price_inr": 14000,
+    "discount_percent": 5,
+    "total_amount_inr": 93100.0,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00048",
+    "order_date": "2025-10-10",
+    "customer": {
+      "customer_id": "CUST003",
+      "customer_name": "Rahul Singh",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 3,
+    "unit_price_inr": 1800,
+    "discount_percent": 10,
+    "total_amount_inr": 4860.0,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00049",
+    "order_date": "2025-01-19",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 3,
+    "unit_price_inr": 14000,
+    "discount_percent": 15,
+    "total_amount_inr": 35700.0,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00050",
+    "order_date": "2025-07-06",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 1,
+    "unit_price_inr": 8500,
+    "discount_percent": 5,
+    "total_amount_inr": 8075.0,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00051",
+    "order_date": "2025-10-14",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 2,
+    "unit_price_inr": 12000,
+    "discount_percent": 5,
+    "total_amount_inr": 22800.0,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00052",
+    "order_date": "2025-01-13",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 3,
+    "unit_price_inr": 8500,
+    "discount_percent": 10,
+    "total_amount_inr": 22950.0,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00053",
+    "order_date": "2025-02-25",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 5,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 60000,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00054",
+    "order_date": "2025-06-29",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 4,
+    "unit_price_inr": 12000,
+    "discount_percent": 10,
+    "total_amount_inr": 43200.0,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00055",
+    "order_date": "2025-06-18",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 4,
+    "unit_price_inr": 65000,
+    "discount_percent": 10,
+    "total_amount_inr": 234000.0,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00056",
+    "order_date": "2025-06-19",
+    "customer": {
+      "customer_id": "CUST005",
+      "customer_name": "Vikram Nair",
+      "city": "Kochi",
+      "state": "Kerala"
+    },
+    "product": {
+      "product_id": "PROD006",
+      "product_name": "Mouse",
+      "category": "Accessories"
+    },
+    "quantity": 7,
+    "unit_price_inr": 900,
+    "discount_percent": 15,
+    "total_amount_inr": 5355.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00057",
+    "order_date": "2025-02-25",
+    "customer": {
+      "customer_id": "CUST005",
+      "customer_name": "Vikram Nair",
+      "city": "Kochi",
+      "state": "Kerala"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 5,
+    "unit_price_inr": 8500,
+    "discount_percent": 0,
+    "total_amount_inr": 42500,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00058",
+    "order_date": "2025-10-23",
+    "customer": {
+      "customer_id": "CUST006",
+      "customer_name": "Meera Iyer",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD007",
+      "product_name": "Printer",
+      "category": "Electronics"
+    },
+    "quantity": 2,
+    "unit_price_inr": 16000,
+    "discount_percent": 10,
+    "total_amount_inr": 28800.0,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00059",
+    "order_date": "2025-10-03",
+    "customer": {
+      "customer_id": "CUST001",
+      "customer_name": "Aarav Sharma",
+      "city": "Bengaluru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD007",
+      "product_name": "Printer",
+      "category": "Electronics"
+    },
+    "quantity": 1,
+    "unit_price_inr": 16000,
+    "discount_percent": 15,
+    "total_amount_inr": 13600.0,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00060",
+    "order_date": "2025-06-10",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 6,
+    "unit_price_inr": 14000,
+    "discount_percent": 15,
+    "total_amount_inr": 71400.0,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00061",
+    "order_date": "2025-07-26",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 7,
+    "unit_price_inr": 1800,
+    "discount_percent": 5,
+    "total_amount_inr": 11970.0,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00062",
+    "order_date": "2025-11-12",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD007",
+      "product_name": "Printer",
+      "category": "Electronics"
+    },
+    "quantity": 7,
+    "unit_price_inr": 16000,
+    "discount_percent": 0,
+    "total_amount_inr": 112000,
+    "payment_status": "Pending",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00063",
+    "order_date": "2025-04-18",
+    "customer": {
+      "customer_id": "CUST009",
+      "customer_name": "Arjun Rao",
+      "city": "Mysuru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 5,
+    "unit_price_inr": 65000,
+    "discount_percent": 5,
+    "total_amount_inr": 308750.0,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00064",
+    "order_date": "2025-09-19",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD008",
+      "product_name": "Headset",
+      "category": "Accessories"
+    },
+    "quantity": 8,
+    "unit_price_inr": 2500,
+    "discount_percent": 0,
+    "total_amount_inr": 20000,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00065",
+    "order_date": "2025-05-01",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 6,
+    "unit_price_inr": 1800,
+    "discount_percent": 0,
+    "total_amount_inr": 10800,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00066",
+    "order_date": "2025-05-06",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 1,
+    "unit_price_inr": 8500,
+    "discount_percent": 0,
+    "total_amount_inr": 8500,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00067",
+    "order_date": "2025-09-11",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD007",
+      "product_name": "Printer",
+      "category": "Electronics"
+    },
+    "quantity": 4,
+    "unit_price_inr": 16000,
+    "discount_percent": 10,
+    "total_amount_inr": 57600.0,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00068",
+    "order_date": "2025-04-23",
+    "customer": {
+      "customer_id": "CUST003",
+      "customer_name": "Rahul Singh",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 2,
+    "unit_price_inr": 65000,
+    "discount_percent": 10,
+    "total_amount_inr": 117000.0,
+    "payment_status": "Paid",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00069",
+    "order_date": "2025-03-10",
+    "customer": {
+      "customer_id": "CUST001",
+      "customer_name": "Aarav Sharma",
+      "city": "Bengaluru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 2,
+    "unit_price_inr": 12000,
+    "discount_percent": 10,
+    "total_amount_inr": 21600.0,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00070",
+    "order_date": "2025-09-01",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD007",
+      "product_name": "Printer",
+      "category": "Electronics"
+    },
+    "quantity": 8,
+    "unit_price_inr": 16000,
+    "discount_percent": 0,
+    "total_amount_inr": 128000,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00071",
+    "order_date": "2025-05-21",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 8,
+    "unit_price_inr": 1800,
+    "discount_percent": 0,
+    "total_amount_inr": 14400,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00072",
+    "order_date": "2025-06-13",
+    "customer": {
+      "customer_id": "CUST005",
+      "customer_name": "Vikram Nair",
+      "city": "Kochi",
+      "state": "Kerala"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 5,
+    "unit_price_inr": 12000,
+    "discount_percent": 5,
+    "total_amount_inr": 57000.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00073",
+    "order_date": "2025-04-20",
+    "customer": {
+      "customer_id": "CUST003",
+      "customer_name": "Rahul Singh",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 7,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 84000,
+    "payment_status": "Paid",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00074",
+    "order_date": "2025-02-01",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD006",
+      "product_name": "Mouse",
+      "category": "Accessories"
+    },
+    "quantity": 8,
+    "unit_price_inr": 900,
+    "discount_percent": 10,
+    "total_amount_inr": 6480.0,
+    "payment_status": "Paid",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00075",
+    "order_date": "2025-01-04",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 7,
+    "unit_price_inr": 65000,
+    "discount_percent": 10,
+    "total_amount_inr": 409500.0,
+    "payment_status": "Pending",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00076",
+    "order_date": "2025-04-23",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD007",
+      "product_name": "Printer",
+      "category": "Electronics"
+    },
+    "quantity": 4,
+    "unit_price_inr": 16000,
+    "discount_percent": 10,
+    "total_amount_inr": 57600.0,
+    "payment_status": "Pending",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00077",
+    "order_date": "2025-07-27",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 7,
+    "unit_price_inr": 65000,
+    "discount_percent": 5,
+    "total_amount_inr": 432250.0,
+    "payment_status": "Paid",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00078",
+    "order_date": "2025-10-16",
+    "customer": {
+      "customer_id": "CUST003",
+      "customer_name": "Rahul Singh",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD001",
+      "product_name": "Laptop",
+      "category": "Electronics"
+    },
+    "quantity": 7,
+    "unit_price_inr": 65000,
+    "discount_percent": 15,
+    "total_amount_inr": 386750.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00079",
+    "order_date": "2025-01-26",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 8,
+    "unit_price_inr": 8500,
+    "discount_percent": 0,
+    "total_amount_inr": 68000,
+    "payment_status": "Pending",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00080",
+    "order_date": "2025-06-22",
+    "customer": {
+      "customer_id": "CUST006",
+      "customer_name": "Meera Iyer",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 8,
+    "unit_price_inr": 12000,
+    "discount_percent": 5,
+    "total_amount_inr": 91200.0,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00081",
+    "order_date": "2025-01-10",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 2,
+    "unit_price_inr": 1800,
+    "discount_percent": 10,
+    "total_amount_inr": 3240.0,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00082",
+    "order_date": "2025-05-07",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 1,
+    "unit_price_inr": 14000,
+    "discount_percent": 0,
+    "total_amount_inr": 14000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00083",
+    "order_date": "2025-08-31",
+    "customer": {
+      "customer_id": "CUST010",
+      "customer_name": "Neha Gupta",
+      "city": "Jaipur",
+      "state": "Rajasthan"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 4,
+    "unit_price_inr": 8500,
+    "discount_percent": 0,
+    "total_amount_inr": 34000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00084",
+    "order_date": "2025-11-07",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 6,
+    "unit_price_inr": 1800,
+    "discount_percent": 0,
+    "total_amount_inr": 10800,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00085",
+    "order_date": "2025-10-22",
+    "customer": {
+      "customer_id": "CUST005",
+      "customer_name": "Vikram Nair",
+      "city": "Kochi",
+      "state": "Kerala"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 1,
+    "unit_price_inr": 14000,
+    "discount_percent": 5,
+    "total_amount_inr": 13300.0,
+    "payment_status": "Refunded",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00086",
+    "order_date": "2025-06-04",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD002",
+      "product_name": "Monitor",
+      "category": "Electronics"
+    },
+    "quantity": 4,
+    "unit_price_inr": 14000,
+    "discount_percent": 0,
+    "total_amount_inr": 56000,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00087",
+    "order_date": "2025-09-17",
+    "customer": {
+      "customer_id": "CUST006",
+      "customer_name": "Meera Iyer",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD007",
+      "product_name": "Printer",
+      "category": "Electronics"
+    },
+    "quantity": 6,
+    "unit_price_inr": 16000,
+    "discount_percent": 0,
+    "total_amount_inr": 96000,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00088",
+    "order_date": "2025-07-05",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD008",
+      "product_name": "Headset",
+      "category": "Accessories"
+    },
+    "quantity": 2,
+    "unit_price_inr": 2500,
+    "discount_percent": 10,
+    "total_amount_inr": 4500.0,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00089",
+    "order_date": "2025-10-03",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 5,
+    "unit_price_inr": 8500,
+    "discount_percent": 15,
+    "total_amount_inr": 36125.0,
+    "payment_status": "Refunded",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00090",
+    "order_date": "2025-02-14",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 6,
+    "unit_price_inr": 1800,
+    "discount_percent": 0,
+    "total_amount_inr": 10800,
+    "payment_status": "Pending",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00091",
+    "order_date": "2025-01-15",
+    "customer": {
+      "customer_id": "CUST004",
+      "customer_name": "Ananya Reddy",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD008",
+      "product_name": "Headset",
+      "category": "Accessories"
+    },
+    "quantity": 7,
+    "unit_price_inr": 2500,
+    "discount_percent": 5,
+    "total_amount_inr": 16625.0,
+    "payment_status": "Refunded",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00092",
+    "order_date": "2025-05-13",
+    "customer": {
+      "customer_id": "CUST003",
+      "customer_name": "Rahul Singh",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD008",
+      "product_name": "Headset",
+      "category": "Accessories"
+    },
+    "quantity": 4,
+    "unit_price_inr": 2500,
+    "discount_percent": 5,
+    "total_amount_inr": 9500.0,
+    "payment_status": "Pending",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00093",
+    "order_date": "2025-04-08",
+    "customer": {
+      "customer_id": "CUST010",
+      "customer_name": "Neha Gupta",
+      "city": "Jaipur",
+      "state": "Rajasthan"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 1,
+    "unit_price_inr": 1800,
+    "discount_percent": 15,
+    "total_amount_inr": 1530.0,
+    "payment_status": "Paid",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00094",
+    "order_date": "2025-09-09",
+    "customer": {
+      "customer_id": "CUST007",
+      "customer_name": "Karan Das",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD008",
+      "product_name": "Headset",
+      "category": "Accessories"
+    },
+    "quantity": 4,
+    "unit_price_inr": 2500,
+    "discount_percent": 10,
+    "total_amount_inr": 9000.0,
+    "payment_status": "Refunded",
+    "order_status": "Delivered"
+  },
+  {
+    "order_id": "ORD00095",
+    "order_date": "2025-05-05",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 4,
+    "unit_price_inr": 1800,
+    "discount_percent": 10,
+    "total_amount_inr": 6480.0,
+    "payment_status": "Pending",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00096",
+    "order_date": "2025-06-19",
+    "customer": {
+      "customer_id": "CUST008",
+      "customer_name": "Sneha Joshi",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD006",
+      "product_name": "Mouse",
+      "category": "Accessories"
+    },
+    "quantity": 7,
+    "unit_price_inr": 900,
+    "discount_percent": 15,
+    "total_amount_inr": 5355.0,
+    "payment_status": "Pending",
+    "order_status": "Cancelled"
+  },
+  {
+    "order_id": "ORD00097",
+    "order_date": "2025-03-03",
+    "customer": {
+      "customer_id": "CUST005",
+      "customer_name": "Vikram Nair",
+      "city": "Kochi",
+      "state": "Kerala"
+    },
+    "product": {
+      "product_id": "PROD005",
+      "product_name": "Keyboard",
+      "category": "Accessories"
+    },
+    "quantity": 5,
+    "unit_price_inr": 1800,
+    "discount_percent": 0,
+    "total_amount_inr": 9000,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00098",
+    "order_date": "2025-09-05",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 4,
+    "unit_price_inr": 8500,
+    "discount_percent": 0,
+    "total_amount_inr": 34000,
+    "payment_status": "Pending",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00099",
+    "order_date": "2025-07-04",
+    "customer": {
+      "customer_id": "CUST002",
+      "customer_name": "Priya Patel",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD004",
+      "product_name": "Desk",
+      "category": "Furniture"
+    },
+    "quantity": 5,
+    "unit_price_inr": 12000,
+    "discount_percent": 0,
+    "total_amount_inr": 60000,
+    "payment_status": "Paid",
+    "order_status": "Processing"
+  },
+  {
+    "order_id": "ORD00100",
+    "order_date": "2025-01-28",
+    "customer": {
+      "customer_id": "CUST001",
+      "customer_name": "Aarav Sharma",
+      "city": "Bengaluru",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD003",
+      "product_name": "Office Chair",
+      "category": "Furniture"
+    },
+    "quantity": 5,
+    "unit_price_inr": 8500,
+    "discount_percent": 0,
+    "total_amount_inr": 42500,
+    "payment_status": "Pending",
+    "order_status": "Delivered"
+  }
+]

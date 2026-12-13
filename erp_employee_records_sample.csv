@@ -1,0 +1,101 @@
+employee_id,first_name,last_name,full_name,department,job_title,manager_id,work_location,joining_date,employment_status,annual_salary_inr,email
+EMP0001,Amit,Singh,Amit Singh,Marketing,Content Specialist,,Hyderabad,2019-06-14,Resigned,790000,amit.singh1@example.com
+EMP0002,Rahul,Menon,Rahul Menon,Marketing,Marketing Manager,,Delhi,2025-07-01,Resigned,1020000,rahul.menon2@example.com
+EMP0003,Manish,Kulkarni,Manish Kulkarni,IT,QA Engineer,,Bengaluru,2025-02-01,Resigned,590000,manish.kulkarni3@example.com
+EMP0004,Pooja,Menon,Pooja Menon,Operations,Operations Analyst,,Chennai,2026-06-25,Active,1070000,pooja.menon4@example.com
+EMP0005,Riya,Singh,Riya Singh,IT,Cloud Engineer,,Bengaluru,2024-08-22,Active,1080000,riya.singh5@example.com
+EMP0006,Kavya,Kumar,Kavya Kumar,Operations,Operations Manager,,Pune,2017-05-17,Resigned,1100000,kavya.kumar6@example.com
+EMP0007,Neha,Patel,Neha Patel,Marketing,Marketing Analyst,,Kochi,2019-10-05,Active,690000,neha.patel7@example.com
+EMP0008,Arjun,Rao,Arjun Rao,Sales,Account Manager,,Bengaluru,2025-05-01,Active,800000,arjun.rao8@example.com
+EMP0009,Vikram,Kumar,Vikram Kumar,Operations,Operations Executive,,Delhi,2018-08-10,Active,800000,vikram.kumar9@example.com
+EMP0010,Pooja,Rao,Pooja Rao,Operations,Operations Analyst,,Mumbai,2019-11-29,Resigned,870000,pooja.rao10@example.com
+EMP0011,Vikram,Nair,Vikram Nair,HR,HR Executive,EMP0007,Hyderabad,2020-07-07,Active,880000,vikram.nair11@example.com
+EMP0012,Rahul,Joshi,Rahul Joshi,Finance,Financial Analyst,EMP0003,Delhi,2021-01-24,On Leave,940000,rahul.joshi12@example.com
+EMP0013,Rohan,Kulkarni,Rohan Kulkarni,Operations,Operations Executive,EMP0001,Kochi,2019-10-17,Resigned,380000,rohan.kulkarni13@example.com
+EMP0014,Rohan,Joshi,Rohan Joshi,Sales,Sales Manager,EMP0001,Bengaluru,2022-01-12,Active,520000,rohan.joshi14@example.com
+EMP0015,Divya,Verma,Divya Verma,Finance,Finance Manager,EMP0009,Chennai,2021-03-22,Active,1770000,divya.verma15@example.com
+EMP0016,Neha,Nair,Neha Nair,Sales,Sales Executive,EMP0002,Kochi,2021-03-04,Active,1160000,neha.nair16@example.com
+EMP0017,Aarav,Bose,Aarav Bose,Operations,Operations Manager,EMP0007,Chennai,2019-12-11,Resigned,330000,aarav.bose17@example.com
+EMP0018,Neha,Nair,Neha Nair,Marketing,Content Specialist,EMP0006,Kochi,2022-01-20,Active,1250000,neha.nair18@example.com
+EMP0019,Sanjay,Bose,Sanjay Bose,Marketing,Marketing Analyst,EMP0003,Kochi,2017-03-21,Active,470000,sanjay.bose19@example.com
+EMP0020,Nikhil,Kumar,Nikhil Kumar,HR,HR Executive,EMP0003,Hyderabad,2023-08-11,Active,1440000,nikhil.kumar20@example.com
+EMP0021,Rahul,Sharma,Rahul Sharma,IT,Data Engineer,EMP0008,Bengaluru,2019-08-19,Resigned,1720000,rahul.sharma21@example.com
+EMP0022,Neha,Patel,Neha Patel,HR,Recruiter,EMP0002,Mumbai,2019-01-19,Active,1590000,neha.patel22@example.com
+EMP0023,Nikhil,Menon,Nikhil Menon,Operations,Operations Executive,EMP0008,Delhi,2020-06-07,Active,1460000,nikhil.menon23@example.com
+EMP0024,Vikram,Iyer,Vikram Iyer,Sales,Account Manager,EMP0003,Hyderabad,2017-11-28,Active,690000,vikram.iyer24@example.com
+EMP0025,Neha,Kulkarni,Neha Kulkarni,Sales,Account Manager,EMP0004,Bengaluru,2026-07-12,Active,640000,neha.kulkarni25@example.com
+EMP0026,Riya,Gupta,Riya Gupta,Finance,Finance Manager,EMP0002,Hyderabad,2019-08-31,Resigned,1480000,riya.gupta26@example.com
+EMP0027,Riya,Gupta,Riya Gupta,HR,Recruiter,EMP0008,Delhi,2026-01-15,Active,1170000,riya.gupta27@example.com
+EMP0028,Meera,Singh,Meera Singh,HR,HR Executive,EMP0001,Hyderabad,2026-03-02,Active,870000,meera.singh28@example.com
+EMP0029,Pooja,Kumar,Pooja Kumar,Finance,Financial Analyst,EMP0006,Pune,2023-12-23,Active,910000,pooja.kumar29@example.com
+EMP0030,Pooja,Rao,Pooja Rao,HR,Recruiter,EMP0006,Delhi,2020-03-03,Resigned,910000,pooja.rao30@example.com
+EMP0031,Neha,Bose,Neha Bose,Operations,Operations Manager,EMP0009,Chennai,2019-06-16,Active,880000,neha.bose31@example.com
+EMP0032,Rahul,Iyer,Rahul Iyer,Finance,Accountant,EMP0006,Chennai,2021-12-25,On Leave,1450000,rahul.iyer32@example.com
+EMP0033,Divya,Reddy,Divya Reddy,Sales,Sales Manager,EMP0001,Kochi,2017-05-19,Active,1620000,divya.reddy33@example.com
+EMP0034,Isha,Kulkarni,Isha Kulkarni,Finance,Finance Manager,EMP0004,Delhi,2017-10-14,Active,1220000,isha.kulkarni34@example.com
+EMP0035,Karan,Iyer,Karan Iyer,Marketing,Marketing Manager,EMP0004,Mumbai,2018-08-03,Resigned,1630000,karan.iyer35@example.com
+EMP0036,Kavya,Singh,Kavya Singh,Finance,Finance Manager,EMP0005,Kochi,2020-02-14,Active,1440000,kavya.singh36@example.com
+EMP0037,Amit,Singh,Amit Singh,HR,Recruiter,EMP0004,Chennai,2021-04-10,Active,490000,amit.singh37@example.com
+EMP0038,Nikhil,Verma,Nikhil Verma,IT,Software Engineer,EMP0003,Mumbai,2022-06-13,Resigned,1540000,nikhil.verma38@example.com
+EMP0039,Riya,Iyer,Riya Iyer,Marketing,Marketing Analyst,EMP0006,Delhi,2018-01-28,Active,580000,riya.iyer39@example.com
+EMP0040,Riya,Verma,Riya Verma,Marketing,Marketing Analyst,EMP0006,Hyderabad,2019-07-25,Resigned,810000,riya.verma40@example.com
+EMP0041,Sneha,Verma,Sneha Verma,Operations,Operations Executive,EMP0009,Bengaluru,2019-11-09,Resigned,1270000,sneha.verma41@example.com
+EMP0042,Kavya,Nair,Kavya Nair,Sales,Sales Manager,EMP0003,Mumbai,2019-03-24,Active,920000,kavya.nair42@example.com
+EMP0043,Vikram,Rao,Vikram Rao,IT,Cloud Engineer,EMP0010,Hyderabad,2017-10-25,Active,1650000,vikram.rao43@example.com
+EMP0044,Rohan,Gupta,Rohan Gupta,Marketing,Content Specialist,EMP0010,Kochi,2019-02-25,Active,1240000,rohan.gupta44@example.com
+EMP0045,Priya,Singh,Priya Singh,Sales,Sales Manager,EMP0007,Hyderabad,2024-06-18,Active,1010000,priya.singh45@example.com
+EMP0046,Sneha,Das,Sneha Das,Marketing,Marketing Analyst,EMP0008,Hyderabad,2023-12-21,Active,810000,sneha.das46@example.com
+EMP0047,Divya,Singh,Divya Singh,HR,Recruiter,EMP0009,Bengaluru,2022-08-25,Active,890000,divya.singh47@example.com
+EMP0048,Aarav,Singh,Aarav Singh,Finance,Accountant,EMP0003,Mumbai,2021-01-11,Active,1350000,aarav.singh48@example.com
+EMP0049,Meera,Das,Meera Das,IT,Cloud Engineer,EMP0005,Bengaluru,2022-12-24,Resigned,650000,meera.das49@example.com
+EMP0050,Divya,Verma,Divya Verma,HR,HR Executive,EMP0002,Kochi,2020-05-22,Active,1120000,divya.verma50@example.com
+EMP0051,Sneha,Kulkarni,Sneha Kulkarni,HR,Recruiter,EMP0002,Delhi,2018-10-21,Active,1570000,sneha.kulkarni51@example.com
+EMP0052,Riya,Bose,Riya Bose,IT,Data Engineer,EMP0007,Mumbai,2020-02-10,Resigned,1360000,riya.bose52@example.com
+EMP0053,Neha,Iyer,Neha Iyer,Sales,Sales Executive,EMP0007,Chennai,2025-03-25,Resigned,1410000,neha.iyer53@example.com
+EMP0054,Neha,Kulkarni,Neha Kulkarni,HR,HR Executive,EMP0003,Bengaluru,2018-01-24,On Leave,320000,neha.kulkarni54@example.com
+EMP0055,Manish,Kumar,Manish Kumar,Operations,Operations Manager,EMP0003,Mumbai,2017-05-09,Resigned,480000,manish.kumar55@example.com
+EMP0056,Meera,Iyer,Meera Iyer,Finance,Financial Analyst,EMP0002,Delhi,2018-05-15,Active,940000,meera.iyer56@example.com
+EMP0057,Nikhil,Iyer,Nikhil Iyer,Finance,Finance Manager,EMP0009,Pune,2025-06-19,Active,1750000,nikhil.iyer57@example.com
+EMP0058,Vikram,Kumar,Vikram Kumar,Marketing,Content Specialist,EMP0003,Delhi,2023-04-13,Active,630000,vikram.kumar58@example.com
+EMP0059,Sanjay,Das,Sanjay Das,HR,Recruiter,EMP0007,Bengaluru,2023-06-21,Active,950000,sanjay.das59@example.com
+EMP0060,Karan,Das,Karan Das,Finance,Financial Analyst,EMP0004,Chennai,2018-04-24,Resigned,630000,karan.das60@example.com
+EMP0061,Meera,Verma,Meera Verma,Marketing,Content Specialist,EMP0003,Mumbai,2024-02-13,Active,850000,meera.verma61@example.com
+EMP0062,Rahul,Kumar,Rahul Kumar,Finance,Finance Manager,EMP0010,Hyderabad,2018-11-20,Active,1700000,rahul.kumar62@example.com
+EMP0063,Karan,Menon,Karan Menon,Marketing,Marketing Analyst,EMP0008,Hyderabad,2020-12-09,Resigned,1750000,karan.menon63@example.com
+EMP0064,Sneha,Bose,Sneha Bose,Marketing,Content Specialist,EMP0010,Hyderabad,2022-06-02,On Leave,1050000,sneha.bose64@example.com
+EMP0065,Aarav,Sharma,Aarav Sharma,Operations,Operations Executive,EMP0003,Hyderabad,2024-06-24,Resigned,650000,aarav.sharma65@example.com
+EMP0066,Karan,Nair,Karan Nair,Sales,Sales Executive,EMP0008,Pune,2018-03-30,Resigned,1190000,karan.nair66@example.com
+EMP0067,Vikram,Iyer,Vikram Iyer,Finance,Accountant,EMP0007,Chennai,2017-08-31,Active,1610000,vikram.iyer67@example.com
+EMP0068,Vikram,Rao,Vikram Rao,Marketing,Content Specialist,EMP0007,Bengaluru,2018-08-09,Active,410000,vikram.rao68@example.com
+EMP0069,Divya,Patel,Divya Patel,Sales,Account Manager,EMP0005,Pune,2018-10-18,Active,360000,divya.patel69@example.com
+EMP0070,Vikram,Patel,Vikram Patel,HR,HR Executive,EMP0002,Chennai,2018-05-31,Active,810000,vikram.patel70@example.com
+EMP0071,Sneha,Bose,Sneha Bose,Operations,Operations Analyst,EMP0003,Delhi,2025-05-07,Active,1340000,sneha.bose71@example.com
+EMP0072,Arjun,Iyer,Arjun Iyer,Finance,Financial Analyst,EMP0003,Delhi,2024-12-18,Active,430000,arjun.iyer72@example.com
+EMP0073,Meera,Joshi,Meera Joshi,Finance,Financial Analyst,EMP0006,Pune,2022-05-13,Active,590000,meera.joshi73@example.com
+EMP0074,Meera,Nair,Meera Nair,IT,Cloud Engineer,EMP0003,Mumbai,2020-07-04,Active,1490000,meera.nair74@example.com
+EMP0075,Ananya,Nair,Ananya Nair,Sales,Account Manager,EMP0002,Delhi,2026-05-28,Active,960000,ananya.nair75@example.com
+EMP0076,Meera,Menon,Meera Menon,Sales,Sales Manager,EMP0004,Mumbai,2019-03-18,Active,530000,meera.menon76@example.com
+EMP0077,Meera,Gupta,Meera Gupta,HR,HR Executive,EMP0010,Delhi,2025-08-13,Active,520000,meera.gupta77@example.com
+EMP0078,Kavya,Kumar,Kavya Kumar,Operations,Operations Manager,EMP0003,Bengaluru,2025-10-10,Active,780000,kavya.kumar78@example.com
+EMP0079,Amit,Sharma,Amit Sharma,IT,Data Engineer,EMP0006,Kochi,2017-04-02,On Leave,1100000,amit.sharma79@example.com
+EMP0080,Meera,Kulkarni,Meera Kulkarni,IT,Cloud Engineer,EMP0004,Chennai,2021-09-05,Resigned,570000,meera.kulkarni80@example.com
+EMP0081,Arjun,Iyer,Arjun Iyer,IT,Data Engineer,EMP0009,Hyderabad,2023-08-26,Active,1130000,arjun.iyer81@example.com
+EMP0082,Divya,Reddy,Divya Reddy,IT,Software Engineer,EMP0005,Chennai,2025-09-16,On Leave,820000,divya.reddy82@example.com
+EMP0083,Sanjay,Kumar,Sanjay Kumar,Finance,Accountant,EMP0006,Delhi,2019-08-23,Active,1450000,sanjay.kumar83@example.com
+EMP0084,Nikhil,Verma,Nikhil Verma,Operations,Operations Executive,EMP0006,Pune,2022-07-31,Resigned,630000,nikhil.verma84@example.com
+EMP0085,Amit,Singh,Amit Singh,Sales,Sales Manager,EMP0010,Bengaluru,2020-01-29,Active,1300000,amit.singh85@example.com
+EMP0086,Riya,Menon,Riya Menon,Operations,Operations Manager,EMP0008,Pune,2020-04-22,Active,1680000,riya.menon86@example.com
+EMP0087,Manish,Patel,Manish Patel,Marketing,Marketing Analyst,EMP0002,Delhi,2025-03-10,Active,1280000,manish.patel87@example.com
+EMP0088,Pooja,Verma,Pooja Verma,Finance,Accountant,EMP0003,Pune,2023-11-24,Active,1420000,pooja.verma88@example.com
+EMP0089,Neha,Rao,Neha Rao,IT,QA Engineer,EMP0002,Pune,2020-04-09,Resigned,1250000,neha.rao89@example.com
+EMP0090,Nikhil,Rao,Nikhil Rao,Marketing,Marketing Manager,EMP0007,Bengaluru,2018-11-16,Active,1380000,nikhil.rao90@example.com
+EMP0091,Karan,Bose,Karan Bose,Marketing,Marketing Analyst,EMP0010,Delhi,2019-11-29,Active,1740000,karan.bose91@example.com
+EMP0092,Priya,Verma,Priya Verma,HR,HR Executive,EMP0009,Pune,2019-11-10,Active,1100000,priya.verma92@example.com
+EMP0093,Meera,Sharma,Meera Sharma,Marketing,Content Specialist,EMP0003,Mumbai,2023-09-28,Active,310000,meera.sharma93@example.com
+EMP0094,Neha,Kumar,Neha Kumar,Finance,Finance Manager,EMP0005,Kochi,2018-12-13,Active,1320000,neha.kumar94@example.com
+EMP0095,Karan,Reddy,Karan Reddy,IT,QA Engineer,EMP0010,Pune,2020-05-10,Active,1700000,karan.reddy95@example.com
+EMP0096,Divya,Verma,Divya Verma,Operations,Operations Analyst,EMP0007,Hyderabad,2019-03-04,Resigned,1220000,divya.verma96@example.com
+EMP0097,Sneha,Gupta,Sneha Gupta,IT,Data Engineer,EMP0005,Hyderabad,2018-05-16,Resigned,1740000,sneha.gupta97@example.com
+EMP0098,Aarav,Menon,Aarav Menon,HR,HR Executive,EMP0009,Hyderabad,2019-07-05,Resigned,970000,aarav.menon98@example.com
+EMP0099,Sanjay,Das,Sanjay Das,IT,Software Engineer,EMP0002,Pune,2020-11-30,Active,1390000,sanjay.das99@example.com
+EMP0100,Isha,Joshi,Isha Joshi,Sales,Sales Manager,EMP0010,Pune,2020-01-18,Active,500000,isha.joshi100@example.com
